@@ -1,0 +1,121 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Stormforge Logo" [ref=e6] [cursor=pointer]:
+        - /url: http://stormforge.gg
+        - img "Stormforge Logo" [ref=e7]
+      - generic [ref=e8]:
+        - link "How to play" [ref=e9] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/how-to-connect
+        - link "News" [ref=e10] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news
+        - link "Forum" [ref=e11] [cursor=pointer]:
+          - /url: https://forum.stormforge.gg
+        - link "Shop" [ref=e12] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/shop
+        - link "Logs" [ref=e13] [cursor=pointer]:
+          - /url: https://logs.stormforge.gg
+        - link "FAQ" [ref=e14] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/faq
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - 'button "Region: NA / EU" [ref=e17] [cursor=pointer]':
+            - generic [ref=e18]: "Region:"
+            - generic [ref=e19]: NA / EU
+          - 'generic "Region: NA / EU" [ref=e20]':
+            - link "NA / EU" [ref=e21] [cursor=pointer]:
+              - /url: https://stormforge.gg
+              - generic [ref=e22]: NA / EU
+            - link "Asia" [ref=e23] [cursor=pointer]:
+              - /url: https://cn.stormforge.gg
+              - generic [ref=e24]: Asia
+        - generic [ref=e25]:
+          - button "English" [ref=e26] [cursor=pointer]:
+            - img "English" [ref=e28]
+          - generic "English" [ref=e29]:
+            - link "English English" [ref=e30] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/pagina-inexistente-xyz-abc
+              - img "English" [ref=e32]
+              - generic [ref=e33]: English
+            - link "Polski Polski" [ref=e34] [cursor=pointer]:
+              - /url: http://stormforge.gg/pl/pagina-inexistente-xyz-abc
+              - img "Polski" [ref=e36]
+              - generic [ref=e37]: Polski
+            - link "中文 中文" [ref=e38] [cursor=pointer]:
+              - /url: http://stormforge.gg/cn/pagina-inexistente-xyz-abc
+              - img "中文" [ref=e40]
+              - generic [ref=e41]: 中文
+            - link "Русский Русский" [ref=e42] [cursor=pointer]:
+              - /url: http://stormforge.gg/ru/pagina-inexistente-xyz-abc
+              - img "Русский" [ref=e44]
+              - generic [ref=e45]: Русский
+        - generic [ref=e46] [cursor=pointer]: Login
+        - generic [ref=e47] [cursor=pointer]: Register
+  - navigation [ref=e48]:
+    - link "Stormforge Logo" [ref=e50] [cursor=pointer]:
+      - /url: http://stormforge.gg
+      - img "Stormforge Logo" [ref=e51]
+    - generic [ref=e52]:
+      - generic [ref=e53] [cursor=pointer]: Login
+      - generic [ref=e54] [cursor=pointer]: Register
+    - list [ref=e56]:
+      - listitem [ref=e57]:
+        - link "Shop" [ref=e58] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/shop
+      - listitem [ref=e59]:
+        - link "News" [ref=e60] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news
+      - listitem [ref=e61]:
+        - link "Forum" [ref=e62] [cursor=pointer]:
+          - /url: https://forum.stormforge.gg
+      - listitem [ref=e63]:
+        - link "Logs" [ref=e64] [cursor=pointer]:
+          - /url: https://logs.stormforge.gg
+      - listitem [ref=e65]:
+        - link "How to play" [ref=e66] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/how-to-connect
+      - listitem [ref=e67]:
+        - link "FAQ" [ref=e68] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/faq
+  - contentinfo [ref=e69]:
+    - generic [ref=e72]:
+      - generic:
+        - link "Discord":
+          - /url: https://discord.gg/stormforge
+        - link "Facebook":
+          - /url: https://www.facebook.com/StormforgeOfficial
+        - link "YouTube":
+          - /url: https://www.youtube.com/c/StormforgeOfficial?sub_confirmation=1
+        - link "Instagram":
+          - /url: https://www.instagram.com/stormforge_official/
+        - link "TikTok":
+          - /url: https://www.tiktok.com/@stormforgeofficial
+        - link "Twitter":
+          - /url: https://twitter.com/stormforge_wow
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - img "Stormforge Logo" [ref=e77]
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - strong [ref=e80]: "661676"
+            - text: Players!
+          - generic [ref=e81]:
+            - strong [ref=e82]: "29196"
+            - text: Unique players (last 7 days)
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - link "Rules" [ref=e85] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/rules
+          - link "Terms of use" [ref=e86] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/terms-of-use
+          - link "Privacy policy" [ref=e87] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/privacy-policy
+          - link "Refund policy" [ref=e88] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/refund-policy
+          - link "FAQ" [ref=e89] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+        - generic [ref=e90]: Copyright © Stormforge™ 2026. All rights reserved.
+```
